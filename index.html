@@ -1,0 +1,189 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>For vaidehi</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <canvas id="skyCanvas" aria-hidden="true"></canvas>
+    <div class="cursor-heart" aria-hidden="true">♥</div>
+    <button class="music-toggle" type="button" aria-label="Toggle music">♪</button>
+
+    <main>
+      <section class="gate active" id="gate" aria-label="Unlock the surprise">
+        <button class="moon" id="moon" type="button" aria-label="Moon"></button>
+        <div class="cloud cloud-one"></div>
+        <div class="cloud cloud-two"></div>
+        <div class="gate-card">
+          <div class="glow-heart" id="mainHeart">♥</div>
+          <p class="typewriter" id="typewriter"></p>
+          <button class="primary-btn start-btn" id="startJourney" type="button">Start the surprise ♥</button>
+          <p class="gate-message" id="gateMessage" aria-live="polite"></p>
+        </div>
+      </section>
+
+      <section class="welcome hidden" id="welcome">
+        <h1>Welcome, my favourite person ❤️</h1>
+      </section>
+
+      <div class="site hidden" id="site">
+        <section class="hero section" id="hero">
+          <div class="hero-copy">
+            <p class="hero-line">Hey vaidehi...</p>
+            <p class="hero-line">I've been waiting for you.</p>
+            <p class="hero-line">There are a few things...</p>
+            <p class="hero-line">I never really said properly.</p>
+            <button class="primary-btn scroll-next" type="button">Continue ♥</button>
+          </div>
+        </section>
+
+        <section class="section talk">
+          <p>So...</p>
+          <p>You finally came.</p>
+          <p>I knew curiosity would win.</p>
+          <p>You clicked every heart just to reach here.</p>
+          <p>I would've waited forever.</p>
+        </section>
+
+        <section class="section photos">
+          <h2>Two Little Frames For Us</h2>
+          <div class="photo-grid">
+            <figure class="photo-frame landscape-photo">
+              <img src="assets/vaidehi-photo-1.jpg" alt="vaidehi smiling in a cozy sweater" />
+            </figure>
+            <figure class="photo-frame portrait-photo">
+              <img src="assets/vaidehi-photo-2.jpg" alt="vaidehi taking a sunny selfie" />
+            </figure>
+          </div>
+        </section>
+
+        <section class="section">
+          <h2>Reasons Why I Like You</h2>
+          <div class="reason-grid" id="reasonGrid"></div>
+        </section>
+
+        <section class="section meter">
+          <h2>Flirting Meter</h2>
+          <input id="flirtSlider" type="range" min="0" max="100" value="12" />
+          <strong id="flirtValue">12%</strong>
+          <p id="flirtVerdict">Careful. This thing is dramatic.</p>
+        </section>
+
+        <section class="section game">
+          <h2>Catch Falling Hearts</h2>
+          <p id="gameMessage">Catch a heart. I dare you.</p>
+          <div class="game-box" id="gameBox"></div>
+        </section>
+
+        <section class="section quiz">
+          <h2>How Well Do You Know Me?</h2>
+          <div id="quizBox"></div>
+        </section>
+
+        <section class="section calculator">
+          <h2>Love Calculator</h2>
+          <div class="name-row">
+            <input id="herName" placeholder="Her name" />
+            <input id="myName" placeholder="My name" />
+          </div>
+          <button class="primary-btn" id="calcLove" type="button">Calculate</button>
+          <div class="calc-result" id="calcResult">∞ %</div>
+          <p id="calcText">System waiting politely.</p>
+        </section>
+
+        <section class="section truth">
+          <h2>Truth or Dare</h2>
+          <div class="button-row">
+            <button class="primary-btn" data-kind="truth" type="button">Truth</button>
+            <button class="primary-btn" data-kind="dare" type="button">Dare</button>
+          </div>
+          <p id="truthText">Choose one, brave girl.</p>
+        </section>
+
+        <section class="section steal">
+          <h2>Steal My Heart</h2>
+          <p>Only one of these hearts opens.</p>
+          <div class="steal-zone" id="stealZone"></div>
+          <p id="stealText"></p>
+        </section>
+
+        <section class="section blush">
+          <h2>Blush Generator</h2>
+          <button class="primary-btn" id="blushBtn" type="button">Press Carefully</button>
+          <p id="blushText">Your compliment is charging.</p>
+        </section>
+
+        <section class="section letter">
+          <h2>A Letter I Meant To Say Slowly</h2>
+          <p>
+            vaidehi, being close to you feels like finding a softer version of the world. You have this way of
+            making ordinary days feel safe, warm, and worth remembering. I love the comfort in our conversations,
+            the trust that keeps growing between us, and the way late-night talks can turn into a place I never
+            want to leave.
+          </p>
+          <p>
+            I am grateful for every laugh, every tiny memory, every moment where you made me feel lucky without
+            even trying. You changed my life quietly and beautifully. I miss you in small ways and big ways, and I
+            keep dreaming of more adventures with you: more silly jokes, more honest talks, more sunsets, more us.
+          </p>
+        </section>
+
+        <section class="section timeline">
+          <h2>Memory Timeline</h2>
+          <div class="timeline-list">
+            <article><span>Date placeholder</span><strong>The day we met</strong></article>
+            <article><span>Date placeholder</span><strong>First smile</strong></article>
+            <article><span>Date placeholder</span><strong>First laugh</strong></article>
+            <article><span>Date placeholder</span><strong>First blush</strong></article>
+            <article><span>Someday</span><strong>Our future</strong></article>
+          </div>
+        </section>
+
+        <section class="section future">
+          <h2>Our Future</h2>
+          <p>
+            I want sunsets with you, coffee dates where time forgets to hurry, movie nights, long drives, rain
+            walks, random adventures, and tiny happy moments that become our favourite stories. I want the simple
+            things too: choosing snacks, laughing at nothing, and growing old with the same ridiculous flirting.
+          </p>
+        </section>
+
+        <section class="section promises">
+          <h2>Promise Wall</h2>
+          <div class="promise-grid" id="promiseGrid"></div>
+        </section>
+
+        <section class="section rain">
+          <h2>Heart Rain</h2>
+          <button class="primary-btn" id="heartRain" type="button">Touch Me ❤️</button>
+        </section>
+
+        <section class="section final">
+          <h2>Happy Girlfriend Day ❤️</h2>
+          <p>
+            I hope this made you smile first, laugh a little next, blush somewhere in the middle, and feel how much
+            you matter by the end. You are my favourite person, my sweetest thought, and the reason this whole
+            little universe exists.
+          </p>
+          <button class="primary-btn" id="loveBtn" type="button">I Love You</button>
+          <p class="final-lines">And if I had to choose again...<br />It would still be you.</p>
+          <p class="hidden-final" id="hiddenFinal">
+            No matter how many websites I could build... none could ever describe how much you mean to me.
+          </p>
+        </section>
+      </div>
+
+      <div class="secret-note" id="secretNote">Secret moon note: I still choose your smile first.</div>
+      <div class="vault hidden" id="vault">
+        <button type="button" id="closeVault" aria-label="Close vault">×</button>
+        <h2>Tiny Hidden Vault</h2>
+        <div id="vaultLines"></div>
+      </div>
+      <button class="tiny-heart" id="tinyHeart" type="button" aria-label="Hidden heart">♥</button>
+    </main>
+
+    <script src="script.js"></script>
+  </body>
+</html>
